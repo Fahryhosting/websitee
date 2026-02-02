@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Store - Jualan Kuota, Pulsa, Dana & Game</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="assets/logo.png" type="image/png">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <nav>
+            <div class="logo">Digital Store</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#produk">Produk & Harga</a></li>
+                <li><a href="#cara-order">Cara Order</a></li>
+                <li><a href="#testimoni">Testimoni</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section (Hero) -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-on-scroll">Jualan Digital Terpercaya</h1>
+            <p class="animate-on-scroll">Kuota, Pulsa, Dana, Game, Nokos, Suntik Sosmed – Cepat & Aman!</p>
+            <a href="#produk" class="btn-primary animate-on-scroll">Lihat Produk</a>
+        </div>
+        <div class="trust-badges">
+            <span>✅ 100% Aman</span>
+            <span>🚀 Instant Delivery</span>
+            <span>💬 Support 24/7</span>
+        </div>
+    </section>
+
+    <!-- Produk & Harga Section -->
+    <section id="produk" class="produk">
+        <h2>Produk & Harga</h2>
+        <div class="produk-grid">
+            <!-- Paket Kuota -->
+            <div class="produk-card animate-on-scroll">
+                <h3>Paket Kuota Internet</h3>
+                <p>Rp 50.000 - 5GB</p>
+                <button class="btn-order" onclick="orderWhatsApp('Paket Kuota 5GB', '50000')">Order Sekarang</button>
+            </div>
+            <!-- Pulsa -->
+            <div class="produk-card animate-on-scroll">
+                <h3>Pulsa All Operator</h3>
+                <p>Rp 25.000 - 25K Pulsa</p>
+                <button class="btn-order" onclick="orderWhatsApp('Pulsa 25K', '25000')">Order Sekarang</button>
+            </div>
+            <!-- Top Up Dana -->
+            <div class="produk-card animate-on-scroll">
+                <h3>Top Up Dana / E-Wallet</h3>
+                <p>Rp 100.000 - 100K Dana</p>
+                <button class="btn-order" onclick="orderWhatsApp('Top Up Dana 100K', '100000')">Order Sekarang</button>
+            </div>
+            <!-- Top Up Game -->
+            <div class="produk-card animate-on-scroll">
+                <h3>Top Up Game (ML, FF, PUBG)</h3>
+                <p>Rp 50.000 - 100 Diamonds ML</p>
+                <button class="btn-order" onclick="orderWhatsApp('Top Up ML 100 Diamonds', '50000')">Order Sekarang</button>
+            </div>
+            <!-- Nokos -->
+            <div class="produk-card animate-on-scroll">
+                <h3>Nokos</h3>
+                <p>Rp 10.000 - 1 Nokos</p>
+                <button class="btn-order" onclick="orderWhatsApp('Nokos 1', '10000')">Order Sekarang</button>
+            </div>
+            <!-- Suntik Sosmed -->
+            <div class="produk-card animate-on-scroll">
+                <h3>Suntik Sosmed (Followers, Likes)</h3>
+                <p>Rp 20.000 - 100 Followers</p>
+                <button class="btn-order" onclick="orderWhatsApp('Suntik 100 Followers', '20000')">Order Sekarang</button>
+            </div>
+        </div>
+        <div class="promo-banner">🎉 Promo: Diskon 10% untuk Order > Rp 100K!</div>
+    </section>
+
+    <!-- Cara Order Section -->
+    <section id="cara-order" class="cara-order">
+        <h2>Cara Order</h2>
+        <ol>
+            <li>Pilih produk di atas.</li>
+            <li>Klik "Order Sekarang" – otomatis buka WhatsApp.</li>
+            <li>Kirim pesan dengan detail ID/Nomor Anda.</li>
+            <li>Bayar & tunggu instant delivery!</li>
+        </ol>
+    </section>
+
+    <!-- Testimoni Section -->
+    <section id="testimoni" class="testimoni">
+        <h2>Testimoni</h2>
+        <div class="testimoni-grid">
+            <div class="testimoni-card">"Cepat banget! Kuota langsung masuk." - User A</div>
+            <div class="testimoni-card">"Pulsa aman, recommended!" - User B</div>
+            <div class="testimoni-card">"Game top up tanpa ribet." - User C</div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <h2>FAQ</h2>
+        <details>
+            <summary>Apakah aman?</summary>
+            <p>Ya, 100% aman dengan enkripsi.</p>
+        </details>
+        <details>
+            <summary>Berapa lama proses?</summary>
+            <p>Instant setelah pembayaran.</p>
+        </details>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="kontak">
+        <h2>Kontak Kami</h2>
+        <p>Hubungi via WhatsApp: +6281234567890</p>
+    </section>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/6281234567890?text=Halo,%20saya%20mau%20order!" class="whatsapp-float" target="_blank">
+        💬 WhatsApp
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
